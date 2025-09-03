@@ -1,0 +1,8 @@
+{
+  "name": "Wow Check-in",
+  "description": "A modern, mobile-first employee check-in application featuring location verification, QR code scanning, leave/OT requests with approval workflows, and profile management. Designed for seamless integration with LINE OA.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
